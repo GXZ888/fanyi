@@ -41,7 +41,7 @@
 **方式三：直接安装链接**
 
 ```
-https://raw.githubusercontent.com/YOUR_USERNAME/ai-translator-userscript/main/translator.user.js
+https://raw.githubusercontent.com/GXZ888/ai-translator-userscript/main/translator.user.js
 ```
 
 ## ⚙️ 配置
